@@ -1,16 +1,76 @@
-# React + Vite
+# NeuroCalc X 🧠✨  
+### AI-Powered, Visually Immersive Smart Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NeuroCalc X is a full-stack, AI-enhanced calculator that understands **natural language**, supports **voice interaction**, and dynamically routes user queries through a **hybrid AI inference system**. It combines local NLP logic for speed, cloud and on-device LLMs for reasoning, and a visually stunning, motion-driven UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🧠 **Natural Language Math**
+  - Examples:  
+    `add 25 and 17`  
+    `explain 25 + 17`  
+    `square root of 144`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ⚡ **Hybrid AI Inference**
+  - Local rule-based NLP for instant computation
+  - OpenAI GPT for complex reasoning & explanations
+  - Optional on-device LLM (Ollama) for privacy-first AI
 
-## Expanding the ESLint configuration
+- 🎙️ **Voice → Math → Speech**
+  - Speech-to-text input
+  - Text-to-speech output
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ✨ **Visually Stunning UI**
+  - Glassmorphic design
+  - Animated gradients
+  - Cursor-based spotlight lighting
+  - Motion-driven micro-interactions (Framer Motion)
+
+- 🕒 **Animated Calculation History**
+  - Timeline-style history with smooth transitions
+
+---
+
+## 🏗️ Architecture
+
+
+
+Frontend (React + Vite)
+│
+├── Landing Page
+├── Calculator UI (Motion + Glassmorphism)
+│
+├── Local NLP Engine (Fast Path)
+│
+└── Backend API (Node + Express)
+├── OpenAI GPT (Cloud Reasoning)
+└── Ollama (Local LLM – Optional)
+
+**Design Philosophy:**  
+Simple queries are handled locally for performance, while complex or explanatory queries are routed to LLMs — optimizing **latency, cost, and privacy**.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React + Vite
+- Tailwind CSS
+- Framer Motion
+- React Router
+- Web Speech API
+
+### Backend
+- Node.js
+- Express
+- OpenAI API
+- Ollama (local LLM)
+- dotenv, CORS
+
+---
+
+## ▶️ Run Locally
+Open: http://localhost:5173
+
